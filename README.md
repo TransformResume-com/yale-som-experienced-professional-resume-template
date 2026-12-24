@@ -10,6 +10,14 @@
 
 A two-page resume for experienced professionals applying to MBA programmes or changing careers. Opens with a summary statement, then relevant experience grouped by employer, education and additional information, in a plain serif layout with places and years at the right.
 
+## Who this is for
+
+Students and graduates of Yale SOM Experienced Professional (YALE) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Yale SOM Experienced Professional resume template, Yale SOM Experienced Professional resume, Yale SOM Experienced Professional CV, YALE resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
